@@ -1,0 +1,92 @@
+{
+  "Smartwatch Pro X": {
+    "specs": {
+      "display": "1.5-inch AMOLED",
+      "battery": "7 days",
+      "water_resistant": "Yes, up to 50m",
+      "features": ["Heart Rate Monitor", "GPS", "Sleep Tracking"]
+    },
+    "stock": 15,
+    "sale_info": "10% off this month",
+    "shipping": "Ships in 2-3 business days",
+    "faq": {
+      "return_policy": "Returns accepted within 30 days of purchase.",
+      "warranty": "1-year limited warranty."
+    }
+  },
+  "Noise-Canceling Headphones Z": {
+    "specs": {
+      "type": "Over-ear",
+      "battery": "20 hours",
+      "wireless": "Yes, Bluetooth 5.0",
+      "features": ["Active Noise Cancellation", "Built-in Mic"]
+    },
+    "stock": 8,
+    "sale_info": "Free carrying case with purchase",
+    "shipping": "Ships in 1-2 business days",
+    "faq": {
+      "return_policy": "Returns accepted within 15 days.",
+      "warranty": "6-month manufacturer warranty."
+    }
+  },
+  "Wireless Keyboard K1": {
+    "specs": {
+      "layout": "QWERTY",
+      "battery": "6 months",
+      "connection": "2.4 GHz wireless",
+      "features": ["Compact design", "Quiet keys"]
+    },
+    "stock": 20,
+    "sale_info": "Buy 1 get 1 at 50% off",
+    "shipping": "Ships in 3 business days",
+    "faq": {
+      "return_policy": "Returns accepted within 30 days.",
+      "warranty": "1-year warranty."
+    }
+  },
+  "Gaming Mouse G5": {
+    "specs": {
+      "dpi": "16000",
+      "buttons": 8,
+      "connection": "Wired USB",
+      "features": ["RGB Lighting", "Customizable macros"]
+    },
+    "stock": 12,
+    "sale_info": "No current discounts",
+    "shipping": "Ships in 2 business days",
+    "faq": {
+      "return_policy": "Returns accepted within 14 days.",
+      "warranty": "6-month warranty."
+    }
+  },
+  "Portable Bluetooth Speaker S3": {
+    "specs": {
+      "battery": "10 hours",
+      "waterproof": "IPX7",
+      "connectivity": ["Bluetooth 5.0", "Aux Input"],
+      "features": ["360-degree sound", "Built-in mic"]
+    },
+    "stock": 5,
+    "sale_info": "20% off this weekend",
+    "shipping": "Ships in 1-2 business days",
+    "faq": {
+      "return_policy": "Returns accepted within 30 days.",
+      "warranty": "1-year warranty."
+    }
+  },
+  "Fitness Tracker F7": {
+    "specs": {
+      "display": "1.2-inch LCD",
+      "battery": "14 days",
+      "features": ["Step Counter", "Heart Rate Monitor", "Sleep Tracker"]
+    },
+    "stock": 10,
+    "sale_info": "Buy 2 get 10% off",
+    "shipping": "Ships in 2-3 business days",
+    "faq": {
+      "return_policy": "Returns accepted within 30 days.",
+      "warranty": "6-month warranty."
+    }
+  }
+}
+
